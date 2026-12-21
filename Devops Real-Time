@@ -112,22 +112,55 @@ Overall, these policies helped us improve code quality, maintain traceability, r
 CICD - Pipelines - Questions.
 -------------------------------------
 
-What pipelines you created in your project ??
------------------------------------------------
-
 
 How will you design CICD workflow from scratch for large enterprise application ???? ( JAVA / Dotnet / Python applications )
 --------------------------------------------------------------------------------------------------------------------------
+If I need to design CICD workflow from scratch for large enterprise application
+i will follow some steps 
 
+1. I will gather the information and understand the architecture ---- is it monolithic, 2 or 3 tier, microservices, 
+      ---- which cloud platform ? , tech stack ?, deployment environments, security requirments, deployment target ??
+
+2. building the infrasturcture  --- services like IAAS, PAAS-- VNET-- isolated network and 
+                                                                     self hosted agent for running the pipelines--- bcz --- one time depencency installation,
+                                                                     fast builds, security , cost optimization 
+                                                            microsoft agents also best in security --patching will taken by them 
+                                                            -- always new assign agent again fresh runs , new installation, and cant access to end points, no backps.
+                                                            
+3. for source management --- azure repos
+4.CICD pipeline creation
+5.secret management -- keyvaults--- secrets and certifications
+6.goverance -- giving less privilleges to user by rbac custom roles and SPN to connect Azure resources
+7.deployment stratgies --- based on applications
+8.monitoring
+9. roll backs if any failures
+
+I will recommened to  use Azure-Devops bcz all services are intergrated 
+this is the approach i will follow if i want to create cicd from  scratch 
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 How do you manage 30 applications on microservices?? and how do you build CICD for microservices ??
 ----------------------------------------------------------------------------------------------------
+In my project, we have multiple microservices with following the same configurations for all applications
+First, we maintain separate repositories
+We use Azure DevOps for source code management and pipeline automation.
+
+Instead of maintaining completely different pipeline configurations for every application, we follow reusable YAML templates.
+
+If the interviewer asks, "Have you worked with templates in Azure DevOps?", you can say:
+"In my project, we used reusable YAML templates to standardize CI/CD pipelines across multiple microservices.
+For example, we maintained common templates for application builds, unit testing, SonarQube analysis, Docker image creation, and Kubernetes deployments.
+Instead of writing the same steps in every application's pipeline, we created common templates and passed application-specific parameters.
+Whenever we needed to modify a common build or deployment process, we updated the template rather than modifying every application pipeline separately.
+This helped us reduce code duplication, improve maintainability, and follow a consistent deployment process."
+
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 How do you trouble shoot if aks deployment failed in production environment ? And how you handle this ? and commands
 -----------------------------------------------------------------------------------------------------------
 
 
-what are the major critical issues that you resolved in CICD pipeline deployments ????
+what are the major critical issues that you resolved in CICD pipeline deployments ??
 --------------------------------------------------------------------------------------
 
 
