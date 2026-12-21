@@ -1,2 +1,80 @@
 Devops Engineer
 ----------------
+
+Can you please introduce yourself ?
+------------------------------------
+Yeah, Thanks for the opportunity
+My self Iam K.Mahidhar. I have 4 years of experience as a Devops engineer 
+I started my carrer with infosys where i worked for several projects ( molina health care , truist, hcsc)
+
+i have hands on experience with azure cloud, CICD-Automation, docker, kubernetes and terraform
+
+In Azure-cloud, I have worked with Multiple resources like Compute, networking, Containers and storage services
+(like governence, compute, networking, azure devops, containers, security ,app services ,infrastructure automation, monitoring, storage)
+
+In DevOps where i closed worked with developers to manage git-repos, branching strategies, pr polices to secure the source code.
+
+And also I have implemented end to end CI/CD pipeline creation which consist build, testing and deploying in dev, qa,uat, stg and production environments.
+ I converted classic pipelines into YAML-based pipelines to improve deployment speed.
+ and also i involved in migrating application deployment from app service to microservices- where we used Docker for containerizing 
+ building the images and pushing to ACR and deployed into AKS.
+
+ coming to DevsecOps --> i worked with sonarqube to scan the code quality and finding the vul and bugs and code smells
+ for docker image scaning i worked with Trivy, aqua to find image vul 
+
+ and also based on client requirements i provisioned infrastucture by using terrafrom on azure cloud 
+
+ Apart from development and automation activities,
+I have experience handling production deployments failures, incidents, troubleshooting the CICD pipelines, 
+And we Followed agile and scrum methodology for supporting applications within the SLA deadlines.
+
+i supported for DR activity to perform failover and failback through pipeines to ensure high availability
+
+yeah, that a breif introduction about me. - thank you!
+=======================================================================================================================================================
+
+what was your day to day activities and roles and responsibiltes in your project ???
+--------------------------------------------------------------------------------------
+Coming to my day to day activities 
+my day starts with a scrum call where we discuss about road blocks,incidents,CICD failed pipelines, jira stories, mails, tickets, to work on daily basis 
+
+Recently i worked for one of the critical applciation called QNXT in healthcare
+where users can login to check the insurance policy, claims, payments and other details 
+
+Once the developer is ready with code then push the code to feature branch
+by using branching polices and pr polices need to secure the code to avoid issues and then
+
+i have implemented end to end CICD pipeline creation by using azure pipelines
+CI consists multiple stages like trigger,code checkout,build, unit-testing, building the application code,integrating sonar and publishing the artifacts.
+CD- by taking the build artifacts and deploying in lower environments and production environments with secure Service connections
+
+For containerization applications
+CICD - consitst multistage pipeline where checkout,build the image and pushing to acr and scan by security tools and deployed to aks by different environments.
+
+For prod environments 
+raising the RFC/ ERFC -- to maintain ctask and with-in the change window it should deploy successfull. and post validations for the applications by monitoring 
+
+--------------------------------------------------
+Coming to Roles and Responsiblites
+--------------------------------------------------
+
+gathering the requirements 
+working with developers to manage repos, branching strategies , pr mereges
+creating required cloud services on azure 
+
+Creating CICD pipelines
+integrating Sonarscan and aqua scan 
+Creating variable groups for different environment 
+creating Service connections
+managing secrets and certificates by azure keyvault and adding security for pipelines to avoid runs
+
+taking care of lower env deployements and prod deployments
+debugging the pipeline issues and prod deployment failures
+monitoring the application logs and metrics 
+tickets sloving and incidents , mails 
+Leading the scrum and standup calls, retospective calls
+updating all efforts in jira dashboards. 
+
+these are the day to day acitivties and roles and responsibilties
+===========================================================================================================================================================
+
