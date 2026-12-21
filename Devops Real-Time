@@ -78,3 +78,58 @@ updating all efforts in jira dashboards.
 these are the day to day acitivties and roles and responsibilties
 ===========================================================================================================================================================
 
+Git- Questions 
+----------------
+what branching stratagies that you used in your project ?? 
+--------------------------------------------------------------
+in my project, we followed a git common branching strategy ---> we used Azure repos for storing source code securly 
+
+We had separate branches for development, testing, release and production
+
+Developers will create a feature branches for developing the new features , once the development is completed --> careful validations merge to Develop Branch 
+From Develop branch we will test in DEVELOPMENT Env and then merge to Release branch we test QA, UAT to find and fix the bugs and issues ,>> if the code is good
+then proceed to Main branch by proper code reviewers and approvals for PR merge and then deploy to Production .
+If incase any critical issues occurs in Production we will create a hot fix branch from main --- perform required testing and ensure to sync to develop branch also .
+by this branching stratgies will help us to maintain code quality and support parallel development.
+
+
+
+what branching policies you implemented in your project ?
+----------------------------------------------------------
+In my project, we implemented several branch policies in Azure Repos to maintain source code quality
+major branch policies we used
+Minimum Number of Reviewers:We configured a minimum number of reviewers for Pull Requests. Developers cannot complete a PR until the required number of reviewers approve the changes.
+Required Reviewers:For critical components, we configured specific team members or code owners as required reviewers to ensure that changes are reviewed by the responsible teams.
+Linked Work Items: We configured linked work item policies to maintain traceability between code changes and Azure Boards work items, such as user stories, tasks, and bugs.
+Restrict Direct Pushes:We restricted direct contributions to protected branches like main and develop through repository permissions. 
+Developers must raise Pull Requests instead of directly pushing changes into these branches.
+Merge Strategy:We controlled the allowed merge strategies to maintain a consistent commit history and follow our team's Git workflow.
+Overall, these policies helped us improve code quality, maintain traceability, reduce accidental changes, and ensure that only reviewed and validated code gets merged into protected branches.
+
+
+===================================================================================================================================================================
+
+CICD - Pipelines - Questions.
+-------------------------------------
+
+What pipelines you created in your project ??
+-----------------------------------------------
+
+
+How will you design CICD workflow from scratch for large enterprise application ???? ( JAVA / Dotnet / Python applications )
+--------------------------------------------------------------------------------------------------------------------------
+
+
+How do you manage 30 applications on microservices?? and how do you build CICD for microservices ??
+----------------------------------------------------------------------------------------------------
+
+How do you trouble shoot if aks deployment failed in production environment ? And how you handle this ? and commands
+-----------------------------------------------------------------------------------------------------------
+
+
+what are the major critical issues that you resolved in CICD pipeline deployments ????
+--------------------------------------------------------------------------------------
+
+
+what are the deployment strategies that you are using in your critical applications ?
+
